@@ -1,0 +1,5 @@
+$kind: collection
+description: "Testes da API REST da Baozi Store. Antes de rodar, altere a variável da coleção 'clienteNome' para SeuNome + RU (ex.: Maria1234567)."
+variables:
+  baseUrl: http://localhost:8080
+  clienteNome: Alan4384682

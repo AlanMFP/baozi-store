@@ -1,0 +1,14 @@
+$kind: http-request
+url: "{{baseUrl}}/produtos/1"
+method: PUT
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "nome": "Baozi de Carne de Porco",
+      "preco": 9.00,
+      "estoque": true
+    }
+order: 4000
